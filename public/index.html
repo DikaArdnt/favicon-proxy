@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Favicons Proxy - Easy Favicon Integration for Any Website</title>
+	<meta name="description" content="Favicons Proxy: A simple and efficient way to add favicons to your website. Supports multiple sources including Google, DuckDuckGo, and Icon Horse.">
+	<style>
+		body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: 0 auto; }
+		h1 { color: #333; }
+		code { background-color: #f4f4f4; padding: 2px 5px; border-radius: 3px; }
+		.favicon-img { width: 32px; height: 32px; max-width: 32px; max-height: 32px; }
+	</style>
+</head>
+<body>
+	<h1>Favicons Proxy</h1>
+	<p>Welcome to the Favicons Proxy service. This tool allows you to easily add favicons to your website by proxying requests through multiple sources.</p>
+	
+	<h2>Demo</h2>
+	<p>Here are some example favicons:</p>
+	<p>
+		<img src="/google.com.ico" alt="Google Favicon" class="favicon-img"> Google<br>
+		<img src="/github.com.ico" alt="GitHub Favicon" class="favicon-img"> GitHub<br>
+		<img src="/stackoverflow.com.ico" alt="Stack Overflow Favicon" class="favicon-img"> Stack Overflow<br>
+		<img src="/me.dikaardnt.com.ico" alt="About Dika Ardnt Favicon" class="favicon-img"> About Dika Ardnt<br>
+	</p>
+	
+	<h2>How to Use</h2>
+	<p>To use the Favicons Proxy in your HTML, simply use the following format in your <code>&lt;link&gt;</code> tag:</p>
+	<pre><code>&lt;link rel="icon" href="https://icon.dikaardnt.com/example.com.ico" type="image/x-icon"&gt;</code></pre>
+	<p>Replace <code>example.com</code> with the domain you want to fetch the favicon for.</p>
+	
+	<h2>Features</h2>
+	<ul>
+		<li>Fetches favicons from multiple sources (Google, DuckDuckGo, Icon Horse)</li>
+		<li>Handles failed requests gracefully</li>
+		<li>Caches successful responses for improved performance</li>
+		<li>Simple to use with a clean URL structure</li>
+	</ul>
+	
+	<h2>API Usage</h2>
+	<p>You can also use this service as an API. Simply make a GET request to:</p>
+	<pre><code>https://icon.dikaardnt.com/example.com.ico</code></pre>
+	<p>This will return the favicon for example.com.</p>
+	
+	<footer>
+		<p>Created by Dika Ardianta | <a href="https://github.com/DikaArdnt/favicon-proxy">GitHub Repository</a></p>
+	</footer>
+</body>
+</html>
